@@ -213,3 +213,16 @@
     });
   }
 })();
+
+// お問い合わせフォーム：入力内容を入れたメールを、利用者のメールアプリで開く
+(function () {
+  var f = document.getElementById("cform");
+  if (!f) return;
+  f.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var g = function (n) { return (f.elements[n].value || "").trim(); };
+    var subject = "[FuwaFuwa] " + g("type");
+    var body = g("name") + "\n" + g("email") + "\n\n" + g("msg") + "\n\n---\n" + location.href;
+    location.href = "mailto:" + f.getAttribute("data-to") + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  });
+})();

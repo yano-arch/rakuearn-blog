@@ -63,16 +63,60 @@
   "privacy_title": "Privacy policy",
   "privacy_body": [
    [
+    "Our approach",
+    "StudyShort Inc. (\"we\") operates FuwaFuwa (https://rakuearn.com, \"the Site\"), a free illustration website. This Privacy Policy explains how we handle information about visitors. The Site can be used without creating an account."
+   ],
+   [
+    "Information we collect",
+    "We may collect the following information:\n・Information you send us when contacting us (such as your name, email address and message)\n・Information sent automatically when you visit the Site (such as IP address, browser type, device information, referring page, pages viewed and time of access)\n・Information collected by advertising providers through cookies and similar technologies (see \"Advertising\" and \"Information sent to third parties\" below)"
+   ],
+   [
+    "How we use information",
+    "We use the information we collect to:\n・Reply to inquiries and contact you when necessary\n・Display and operate the Site reliably, and respond to unauthorized access and security issues\n・Improve the Site and plan new illustrations and articles\n・Serve advertisements and measure their effectiveness"
+   ],
+   [
     "Advertising",
-    "This site uses third-party advertising services such as Google AdSense. These providers may use cookies to show ads based on your visits to this and other websites. You can turn off personalized ads in Google's Ads Settings."
+    "The Site uses Google AdSense, a third-party advertising service.\nThird-party vendors, including Google, use cookies to serve ads based on your prior visits to the Site or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to the Site and/or other sites on the Internet.\nYou may opt out of personalized advertising by visiting Google Ads Settings (https://adssettings.google.com/). You can also opt out of a third-party vendor's use of cookies for personalized advertising by visiting www.aboutads.info.\nFor details on how Google uses information, see \"How Google uses information from sites or apps that use our services\" (https://policies.google.com/technologies/ads).\nAds on the Site are labeled (for example, \"Sponsored\") to distinguish them from our illustrations and content. The Site does not currently carry affiliate advertising."
    ],
    [
     "Analytics",
-    "We may use analytics tools that collect traffic data through cookies. This data is collected anonymously and does not identify you personally."
+    "The Site does not currently use analytics tools that store cookies in your browser, such as Google Analytics.\nWe use Google Search Console to understand how often the Site appears and is clicked in search results; it does not store cookies in visitors' browsers.\nThe Site is delivered through Cloudflare (Cloudflare, Inc.), which processes access records (such as IP address, time and pages viewed) for reliable and secure delivery.\nIf we introduce an analytics tool in the future, we will update this policy."
+   ],
+   [
+    "Information sent to third parties",
+    "The Site uses the following services, and your browser sends information to each provider. The information is handled according to each provider's privacy policy.\n\n■ Google AdSense (Google LLC)\nInformation sent: identifiers such as cookies, IP address, device and browser information, URL of the page viewed, referrer, time of access\nPurpose: serving ads, measuring ad performance, preventing fraud\nPrivacy policy: https://policies.google.com/privacy\nOpt-out (Ads Settings): https://adssettings.google.com/\n\n■ Google Fonts (Google LLC)\nInformation sent: IP address, browser information, referring page\nPurpose: displaying web fonts on the Site\nPrivacy policy: https://policies.google.com/privacy\n\n■ Cloudflare (Cloudflare, Inc.)\nInformation sent: IP address, browser information, URL of the page viewed, time of access\nPurpose: delivering the Site, improving speed, protecting against unauthorized access\nPrivacy policy: https://www.cloudflare.com/privacypolicy/"
+   ],
+   [
+    "Cookies",
+    "Cookies are small pieces of data stored in your browser when you visit a website. They do not contain information that directly identifies you, such as your name, address, email address or phone number.\nYou can disable or delete cookies in your browser settings. If you disable cookies, some features or ads may not display correctly."
+   ],
+   [
+    "Sharing with third parties",
+    "We do not provide your personal information to third parties without your consent, except:\n・When required by law\n・When necessary to protect a person's life, body or property and it is difficult to obtain consent\n・In other cases permitted by applicable personal-information protection laws"
+   ],
+   [
+    "Security",
+    "We take necessary and appropriate measures to prevent the leakage, loss or damage of the information we collect. Information received through inquiries is handled only as needed to respond, and is managed or deleted appropriately once its purpose has been fulfilled."
+   ],
+   [
+    "Requests for disclosure, correction or deletion",
+    "If you request disclosure, correction, suspension of use or deletion of personal information we hold about you, we will respond promptly in accordance with the law after confirming your identity. Please send requests to the contact below."
+   ],
+   [
+    "Disclaimer",
+    "We are not responsible for information or services provided on external sites reached through links or banners on the Site.\nWe strive to keep the articles and illustration information on the Site accurate, but we do not guarantee their accuracy or safety. We are not liable for any damage arising from the use of the Site. Please see the License page for the terms of use of the illustrations."
+   ],
+   [
+    "Copyright",
+    "Copyright in the illustrations and text on the Site belongs to us. The illustrations may be used free of charge within the scope of the License, but please do not redistribute or sell the illustrations themselves, or reproduce our articles without permission."
+   ],
+   [
+    "Changes to this policy",
+    "We may change this policy without notice to reflect changes in law or in the Site. The revised policy takes effect when it is posted on this page.\nEstablished: October 17, 2026\nLast updated: December 20, 2026"
    ],
    [
     "Contact",
-    "If you have any questions, please email us at the address below."
+    "StudyShort Inc. (operator of FuwaFuwa)\nEmail: support@studyshort.co.jp\nSee also the Contact page."
    ]
   ],
   "ad_label": "Advertisement",
@@ -183,7 +227,19 @@
   ],
   "root_intro": "Soft, cute illustrations you can download for free. Commercial use OK, no sign-up, no credit required.",
   "operator": "Operated by StudyShort Inc.",
-  "more": "See more"
+  "more": "See more",
+  "f_name": "Name",
+  "f_email": "Email address",
+  "f_type": "Topic",
+  "f_types": [
+   "Using the illustrations",
+   "Illustration request",
+   "Bug report",
+   "Other"
+  ],
+  "f_msg": "Message",
+  "f_send": "Send with your email app",
+  "f_note": "Pressing the button opens your email app with your message filled in. Check it and send."
  },
  "ja": {
   "lang_name": "日本語",
@@ -249,16 +305,60 @@
   "privacy_title": "プライバシーポリシー",
   "privacy_body": [
    [
+    "基本方針",
+    "株式会社StudyShort（以下「当社」）は、当社が運営するフリーイラスト素材サイト「FuwaFuwa」（https://rakuearn.com、以下「当サイト」）において、利用者の情報を適切に取り扱うため、本プライバシーポリシーを定めます。当サイトは会員登録なしでご利用いただけます。"
+   ],
+   [
+    "取得する情報",
+    "当サイトでは、次の情報を取得することがあります。\n・お問い合わせの際に利用者ご自身が送信された情報（お名前、メールアドレス、お問い合わせ内容など）\n・当サイトへのアクセス時に自動的に送信される情報（IPアドレス、ブラウザの種類、端末の情報、参照元のページ、閲覧したページ、アクセス日時など）\n・広告配信事業者がCookie等を通じて取得する情報（詳しくは「広告について」「利用者情報の外部送信について」をご覧ください）"
+   ],
+   [
+    "利用目的",
+    "取得した情報は、次の目的で利用します。\n・お問い合わせへの回答や、必要なご連絡のため\n・当サイトの表示、安定した運営、不正アクセスやセキュリティ上の問題への対応のため\n・当サイトの改善や、新しいイラスト・記事づくりの参考にするため\n・広告の配信、および広告の効果測定のため"
+   ],
+   [
     "広告について",
-    "当サイトはGoogle AdSenseなどの第三者配信の広告サービスを利用しています。広告配信事業者は、当サイトや他サイトへのアクセス情報をもとに、Cookieを使用して興味に応じた広告を表示することがあります。パーソナライズ広告はGoogleの広告設定から無効にできます。"
+    "当サイトは、第三者配信の広告サービス「Google AdSense（グーグルアドセンス）」を利用しています。\nGoogleなどの第三者配信事業者は、Cookieを使用して、利用者が当サイトや他のウェブサイトに過去にアクセスした際の情報に基づいて広告を配信します。Googleが広告Cookieを使用することにより、Googleやそのパートナーは、当サイトや他のサイトへのアクセス情報に基づいて、利用者に適した広告を表示できます。\n利用者は、Googleの広告設定（https://adssettings.google.com/）でパーソナライズ広告を無効にできます。また、www.aboutads.info にアクセスすれば、パーソナライズ広告に使われる第三者配信事業者のCookieを無効にできます。\nGoogleによる情報の取り扱いについては「Googleのポリシーと規約 ― 広告」（https://policies.google.com/technologies/ads?hl=ja）をご覧ください。\n当サイト内の広告には「スポンサーリンク」などの表示を付け、イラストやコンテンツと区別しています。当サイトでは現在、アフィリエイト（成果報酬型）広告は掲載していません。"
    ],
    [
     "アクセス解析について",
-    "当サイトでは、Cookieを利用してトラフィックデータを収集するアクセス解析ツールを使用する場合があります。このデータは匿名で収集され、個人を特定するものではありません。"
+    "当サイトでは現在、Googleアナリティクスなどの、利用者のブラウザにCookieを保存するアクセス解析ツールは使用していません。\n検索結果での表示回数やクリック数を把握するため、Googleが提供する「Google Search Console」を利用していますが、これは当サイトの利用者のブラウザにCookieを保存するものではありません。\n当サイトの配信には「Cloudflare」（Cloudflare, Inc.）を利用しており、安定した配信と安全のために、アクセスの記録（IPアドレス、日時、閲覧したページなど）が処理されます。\n今後アクセス解析ツールを導入する場合は、本ポリシーを更新してお知らせします。"
    ],
    [
-    "お問い合わせ",
-    "ご質問は下記のメールアドレスまでご連絡ください。"
+    "利用者情報の外部送信について",
+    "当サイトでは、次のサービスを利用しており、利用者のブラウザから各事業者へ情報が送信されます。送信された情報は、各事業者のプライバシーポリシーに従って管理されます。\n\n■ Google AdSense（Google LLC）\n送信される情報：Cookie等の識別子、IPアドレス、端末・ブラウザの情報、閲覧したページのURL、参照元、アクセス日時など\n利用目的：広告の配信、広告の効果測定、不正行為の防止\nプライバシーポリシー：https://policies.google.com/privacy?hl=ja\nオプトアウト（広告設定）：https://adssettings.google.com/\n\n■ Google Fonts（Google LLC）\n送信される情報：IPアドレス、ブラウザの情報、参照元のページなど\n利用目的：ページの文字（フォント）を表示するため\nプライバシーポリシー：https://policies.google.com/privacy?hl=ja\n\n■ Cloudflare（Cloudflare, Inc.）\n送信される情報：IPアドレス、ブラウザの情報、閲覧したページのURL、アクセス日時など\n利用目的：当サイトの配信、表示速度の向上、不正アクセスなどからの保護\nプライバシーポリシー：https://www.cloudflare.com/ja-jp/privacypolicy/"
+   ],
+   [
+    "Cookieについて",
+    "Cookieは、ウェブサイトを閲覧した際にブラウザに保存される小さなデータで、氏名・住所・メールアドレス・電話番号など、個人を直接特定する情報は含まれません。\n利用者はブラウザの設定でCookieを無効にしたり、削除したりできます。ただし、Cookieを無効にすると、一部の機能や広告が正しく表示されない場合があります。"
+   ],
+   [
+    "第三者への提供",
+    "当社は、次の場合を除き、利用者の個人情報を本人の同意なく第三者に提供しません。\n・法令に基づく場合\n・人の生命、身体または財産の保護のために必要で、本人の同意を得ることが難しい場合\n・その他、個人情報の保護に関する法律で認められている場合"
+   ],
+   [
+    "安全管理",
+    "当社は、取得した情報の漏えい、滅失、き損を防ぐため、必要かつ適切な安全管理に努めます。お問い合わせで受け取った情報は、回答や対応に必要な範囲で取り扱い、目的を果たした後は適切に管理・削除します。"
+   ],
+   [
+    "開示・訂正・削除のご請求",
+    "利用者ご本人から、当社が保有する個人情報の開示、訂正、利用停止、削除などのご請求があった場合は、ご本人であることを確認したうえで、法令に従い速やかに対応します。ご請求は下記のお問い合わせ窓口までご連絡ください。"
+   ],
+   [
+    "免責事項",
+    "当サイトからリンクやバナーなどで移動した外部サイトで提供される情報・サービスについて、当社は責任を負いません。\n当サイトの記事やイラストの情報は、できる限り正確になるよう努めていますが、その内容の正確性や安全性を保証するものではありません。当サイトの利用によって生じた損害について、当社は責任を負いかねますのでご了承ください。イラストの利用条件は「利用規約」をご確認ください。"
+   ],
+   [
+    "著作権について",
+    "当サイトに掲載しているイラストと文章の著作権は、当社に帰属します。イラストは「利用規約」の範囲で無料でご利用いただけますが、イラストそのものの再配布・販売や、記事の文章を無断で転載することはご遠慮ください。"
+   ],
+   [
+    "プライバシーポリシーの変更",
+    "当社は、法令の変更や当サイトの内容の変更に合わせて、本ポリシーを予告なく変更することがあります。変更後のポリシーは、当ページに掲載した時点から効力を持ちます。\n制定日：2026年10月17日\n最終改定日：2026年12月20日"
+   ],
+   [
+    "お問い合わせ窓口",
+    "株式会社StudyShort（FuwaFuwa運営）\nメールアドレス：support@studyshort.co.jp\nお問い合わせの方法は「お問い合わせ」のページもご覧ください。"
    ]
   ],
   "ad_label": "広告",
@@ -374,7 +474,19 @@
   "articles_title": "記事｜イラストの選び方・使い方のコツ",
   "articles_lead": "チラシやお便り、プレゼン資料、SNSなどでイラストを上手に使うためのコツや、素材を使うときに知っておきたいことをまとめた記事です。",
   "articles_more": "ほかの記事",
-  "read_more": "続きを読む"
+  "read_more": "続きを読む",
+  "f_name": "お名前",
+  "f_email": "メールアドレス",
+  "f_type": "お問い合わせの種類",
+  "f_types": [
+   "イラストの使い方について",
+   "イラストのリクエスト",
+   "不具合のご報告",
+   "その他"
+  ],
+  "f_msg": "お問い合わせ内容",
+  "f_send": "メールアプリで送信する",
+  "f_note": "「送信する」を押すと、入力した内容が入った状態でメールアプリが開きます。内容を確認してそのまま送信してください。"
  },
  "es": {
   "lang_name": "Español",
@@ -560,7 +672,19 @@
   ],
   "root_intro": "Ilustraciones suaves y lindas para descargar gratis. Uso comercial permitido, sin registro y sin atribución.",
   "operator": "Operado por StudyShort Inc.",
-  "more": "Ver más"
+  "more": "Ver más",
+  "f_name": "Nombre",
+  "f_email": "Correo electrónico",
+  "f_type": "Tema",
+  "f_types": [
+   "Uso de las ilustraciones",
+   "Solicitud de ilustración",
+   "Informe de error",
+   "Otro"
+  ],
+  "f_msg": "Mensaje",
+  "f_send": "Enviar con tu app de correo",
+  "f_note": "Al pulsar el botón se abrirá tu aplicación de correo con el mensaje ya escrito. Revísalo y envíalo."
  },
  "pt": {
   "lang_name": "Português",
@@ -746,7 +870,19 @@
   ],
   "root_intro": "Ilustrações fofas para baixar de graça. Uso comercial liberado, sem cadastro e sem crédito.",
   "operator": "Operado por StudyShort Inc.",
-  "more": "Ver mais"
+  "more": "Ver mais",
+  "f_name": "Nome",
+  "f_email": "E-mail",
+  "f_type": "Assunto",
+  "f_types": [
+   "Uso das ilustrações",
+   "Pedido de ilustração",
+   "Relato de erro",
+   "Outro"
+  ],
+  "f_msg": "Mensagem",
+  "f_send": "Enviar pelo app de e-mail",
+  "f_note": "Ao tocar no botão, seu aplicativo de e-mail abre com a mensagem preenchida. Confira e envie."
  },
  "fr": {
   "lang_name": "Français",
@@ -932,7 +1068,19 @@
   ],
   "root_intro": "Des illustrations douces et mignonnes à télécharger gratuitement. Usage commercial autorisé, sans inscription ni crédit.",
   "operator": "Exploité par StudyShort Inc.",
-  "more": "Voir plus"
+  "more": "Voir plus",
+  "f_name": "Nom",
+  "f_email": "Adresse e-mail",
+  "f_type": "Sujet",
+  "f_types": [
+   "Utilisation des illustrations",
+   "Demande d’illustration",
+   "Signaler un bug",
+   "Autre"
+  ],
+  "f_msg": "Message",
+  "f_send": "Envoyer avec votre messagerie",
+  "f_note": "Le bouton ouvre votre application de messagerie avec votre message déjà rempli. Vérifiez-le puis envoyez-le."
  },
  "de": {
   "lang_name": "Deutsch",
@@ -1118,7 +1266,19 @@
   ],
   "root_intro": "Sanfte, niedliche Illustrationen zum kostenlosen Download. Kommerzielle Nutzung erlaubt, ohne Anmeldung und ohne Quellenangabe.",
   "operator": "Betrieben von StudyShort Inc.",
-  "more": "Mehr ansehen"
+  "more": "Mehr ansehen",
+  "f_name": "Name",
+  "f_email": "E-Mail-Adresse",
+  "f_type": "Thema",
+  "f_types": [
+   "Nutzung der Illustrationen",
+   "Illustrationswunsch",
+   "Fehlermeldung",
+   "Sonstiges"
+  ],
+  "f_msg": "Nachricht",
+  "f_send": "Mit E-Mail-App senden",
+  "f_note": "Der Button öffnet deine E-Mail-App mit der ausgefüllten Nachricht. Prüfe sie und sende sie ab."
  },
  "zh": {
   "lang_name": "简体中文",
@@ -1304,7 +1464,19 @@
   ],
   "root_intro": "柔和可爱的免费插画素材网站。可商用、无需注册、无需注明出处。",
   "operator": "运营：StudyShort Inc.",
-  "more": "查看更多"
+  "more": "查看更多",
+  "f_name": "姓名",
+  "f_email": "电子邮箱",
+  "f_type": "咨询类型",
+  "f_types": [
+   "关于插画的使用",
+   "插画需求",
+   "问题反馈",
+   "其他"
+  ],
+  "f_msg": "咨询内容",
+  "f_send": "用邮件应用发送",
+  "f_note": "点击按钮后，会打开已填好内容的邮件应用。确认后直接发送即可。"
  },
  "ko": {
   "lang_name": "한국어",
@@ -1490,6 +1662,18 @@
   ],
   "root_intro": "부드럽고 귀여운 무료 일러스트 소재 사이트입니다. 상업적 이용 가능, 회원가입·출처 표기 불필요.",
   "operator": "운영: StudyShort Inc.",
-  "more": "더 보기"
+  "more": "더 보기",
+  "f_name": "이름",
+  "f_email": "이메일 주소",
+  "f_type": "문의 종류",
+  "f_types": [
+   "일러스트 사용 방법",
+   "일러스트 요청",
+   "오류 신고",
+   "기타"
+  ],
+  "f_msg": "문의 내용",
+  "f_send": "메일 앱으로 보내기",
+  "f_note": "버튼을 누르면 입력한 내용이 담긴 메일 앱이 열립니다. 확인한 뒤 그대로 보내 주세요."
  }
 }

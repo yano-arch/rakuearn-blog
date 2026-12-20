@@ -213,3 +213,9 @@ a.pg:hover{border-color:var(--ink)}
   .art-title{font-size:15px}
   .art-card .art-desc{-webkit-line-clamp:2;font-size:12.5px}
 }
+.cform{display:grid;gap:14px;margin:24px 0;padding:22px;background:#fff;border:2px solid var(--line);border-radius:18px}
+.cform label{display:grid;gap:6px;font-weight:700;font-size:14px}
+.cform input,.cform select,.cform textarea{font:inherit;font-weight:400;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:none;border-color:var(--ink)}
+.cform button{justify-self:start;cursor:pointer;font:inherit;font-weight:800}
+.cform-note{font-size:13px;color:var(--muted);margin:0}

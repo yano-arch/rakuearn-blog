@@ -649,6 +649,35 @@ def rewarded_modal(lang):
 
 
 TEXT_PAGES = ["about-us", "faq", "license", "privacy", "contact"]
+URL_RE = re.compile(r"(https?://[^\s（）()、。]+|www\.aboutads\.info)")
+
+
+def rich_text(text):
+    """規約などの本文：空行で段落、改行は<br>、URLはリンクにする"""
+    out = []
+    for para in text.split("\n\n"):
+        lines = []
+        for line in para.split("\n"):
+            t_ = e(line)
+            t_ = URL_RE.sub(lambda m: f'<a href="{m.group(1) if m.group(1).startswith("http") else "https://" + m.group(1)}" rel="nofollow noopener" target="_blank">{m.group(1)}</a>', t_)
+            if line.startswith("■"): t_ = f"<strong>{t_}</strong>"
+            lines.append(t_)
+        out.append("<p>" + "<br>".join(lines) + "</p>")
+    return "".join(out)
+
+
+def contact_form(lang):
+    """お問い合わせフォーム（送信ボタンで、入力内容入りのメールを利用者のメールアプリで開く）"""
+    u = UI[lang]
+    opts = "".join(f"<option>{e(x)}</option>" for x in u["f_types"])
+    return f"""<form class="cform" id="cform" data-to="{CONTACT_EMAIL}">
+<label>{e(u['f_name'])}<input name="name" required maxlength="80" autocomplete="name"></label>
+<label>{e(u['f_email'])}<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+<label>{e(u['f_type'])}<select name="type">{opts}</select></label>
+<label>{e(u['f_msg'])}<textarea name="msg" required rows="7" maxlength="3000"></textarea></label>
+<button type="submit" class="btn-more">{e(u['f_send'])}</button>
+<p class="cform-note">{e(u['f_note'])}</p>
+</form>"""
 
 
 def page_text(lang, kind):
@@ -656,14 +685,15 @@ def page_text(lang, kind):
     n = f"{len(ITEMS) // 100 * 100:,}"
     title = u[f"{kind}_title"]
     body_secs = [(h, p.replace("{n}", n)) for h, p in u[f"{kind}_body"]]
-    secs = "".join(f"<h2>{e(h)}</h2><p>{e(p)}</p>" for h, p in body_secs)
+    secs = "".join(f"<h2>{e(h)}</h2>{rich_text(p)}" for h, p in body_secs)
     jsonld = None
     if kind == "faq":
         jsonld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": u["html_lang"],
                   "mainEntity": [{"@type": "Question", "name": h,
                                   "acceptedAnswer": {"@type": "Answer", "text": p}} for h, p in body_secs]}
     mail = f'<p class="mail"><a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a></p>' if kind in ("contact", "privacy", "license") else ""
-    body = f"""<article class="prose"><h1>{e(title)}</h1>{secs}{mail}</article>"""
+    form = contact_form(lang) if kind == "contact" else ""
+    body = f"""<article class="prose"><h1>{e(title)}</h1>{secs}{form}{mail}</article>"""
     desc = body_secs[0][1][:150]
     return layout(lang, kind, None, title, desc, body, jsonld=jsonld)
 

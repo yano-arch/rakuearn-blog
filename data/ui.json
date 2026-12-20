@@ -552,16 +552,60 @@
   "privacy_title": "Política de privacidad",
   "privacy_body": [
    [
-    "Publicidad",
-    "Este sitio utiliza servicios de publicidad de terceros como Google AdSense. Estos proveedores pueden usar cookies para mostrar anuncios basados en tus visitas a este y otros sitios web. Puedes desactivar los anuncios personalizados en la Configuración de anuncios de Google."
+    "Nuestro enfoque",
+    "StudyShort Inc. (\"nosotros\") opera FuwaFuwa (https://rakuearn.com, \"el Sitio\"), un sitio web de ilustraciones gratuitas. Esta Política de Privacidad explica cómo tratamos la información de los visitantes. El Sitio puede utilizarse sin crear una cuenta."
    ],
    [
-    "Analítica",
-    "Podemos usar herramientas de analítica que recopilan datos de tráfico mediante cookies. Estos datos son anónimos y no te identifican personalmente."
+    "Información que recopilamos",
+    "Podemos recopilar la siguiente información:\n・Información que nos envía al contactarnos (como su nombre, dirección de correo electrónico y mensaje)\n・Información enviada automáticamente cuando visita el Sitio (como la dirección IP, el tipo de navegador, la información del dispositivo, la página de referencia, las páginas visitadas y la hora de acceso)\n・Información recopilada por los proveedores de publicidad mediante cookies y tecnologías similares (consulte \"Publicidad\" e \"Información enviada a terceros\" más abajo)"
+   ],
+   [
+    "Cómo utilizamos la información",
+    "Utilizamos la información que recopilamos para:\n・Responder a consultas y ponernos en contacto con usted cuando sea necesario\n・Mostrar y operar el Sitio de forma fiable, y responder a accesos no autorizados y problemas de seguridad\n・Mejorar el Sitio y planificar nuevas ilustraciones y artículos\n・Mostrar anuncios y medir su eficacia"
+   ],
+   [
+    "Publicidad",
+    "El Sitio utiliza Google AdSense, un servicio de publicidad de terceros.\nLos proveedores externos, incluido Google, utilizan cookies para mostrar anuncios basados en sus visitas anteriores al Sitio o a otros sitios web. El uso de cookies publicitarias por parte de Google le permite a este y a sus socios mostrarle anuncios basados en sus visitas al Sitio y/o a otros sitios de Internet.\nPuede inhabilitar la publicidad personalizada visitando la Configuración de anuncios de Google (https://adssettings.google.com/). También puede inhabilitar el uso de cookies de un proveedor externo para publicidad personalizada visitando www.aboutads.info.\nPara obtener más información sobre cómo utiliza Google la información, consulte \"Cómo utiliza Google la información de los sitios web o aplicaciones que utilizan sus servicios\" (https://policies.google.com/technologies/ads).\nLos anuncios del Sitio están etiquetados (por ejemplo, \"Patrocinado\") para distinguirlos de nuestras ilustraciones y contenidos. Actualmente, el Sitio no incluye publicidad de afiliados."
+   ],
+   [
+    "Análisis",
+    "Actualmente, el Sitio no utiliza herramientas de análisis que almacenen cookies en su navegador, como Google Analytics.\nUtilizamos Google Search Console para conocer con qué frecuencia aparece el Sitio en los resultados de búsqueda y se hace clic en él; esta herramienta no almacena cookies en los navegadores de los visitantes.\nEl Sitio se distribuye a través de Cloudflare (Cloudflare, Inc.), que procesa registros de acceso (como la dirección IP, la hora y las páginas visitadas) para una distribución fiable y segura.\nSi en el futuro introducimos una herramienta de análisis, actualizaremos esta política."
+   ],
+   [
+    "Información enviada a terceros",
+    "El Sitio utiliza los siguientes servicios, y su navegador envía información a cada proveedor. La información se trata de acuerdo con la política de privacidad de cada proveedor.\n\n■ Google AdSense (Google LLC)\nInformación enviada: identificadores como cookies, dirección IP, información del dispositivo y del navegador, URL de la página visitada, página de referencia, hora de acceso\nFinalidad: mostrar anuncios, medir el rendimiento de los anuncios, prevenir el fraude\nPolítica de privacidad: https://policies.google.com/privacy\nInhabilitación (Configuración de anuncios): https://adssettings.google.com/\n\n■ Google Fonts (Google LLC)\nInformación enviada: dirección IP, información del navegador, página de referencia\nFinalidad: mostrar fuentes web en el Sitio\nPolítica de privacidad: https://policies.google.com/privacy\n\n■ Cloudflare (Cloudflare, Inc.)\nInformación enviada: dirección IP, información del navegador, URL de la página visitada, hora de acceso\nFinalidad: distribuir el Sitio, mejorar la velocidad, proteger contra accesos no autorizados\nPolítica de privacidad: https://www.cloudflare.com/privacypolicy/"
+   ],
+   [
+    "Cookies",
+    "Las cookies son pequeños datos que se almacenan en su navegador cuando visita un sitio web. No contienen información que lo identifique directamente, como su nombre, dirección postal, dirección de correo electrónico o número de teléfono.\nPuede desactivar o eliminar las cookies en la configuración de su navegador. Si desactiva las cookies, es posible que algunas funciones o anuncios no se muestren correctamente."
+   ],
+   [
+    "Comunicación a terceros",
+    "No facilitamos su información personal a terceros sin su consentimiento, salvo en los siguientes casos:\n・Cuando lo exija la ley\n・Cuando sea necesario para proteger la vida, la integridad física o los bienes de una persona y resulte difícil obtener el consentimiento\n・En otros casos permitidos por la legislación aplicable en materia de protección de datos personales"
+   ],
+   [
+    "Seguridad",
+    "Adoptamos las medidas necesarias y adecuadas para evitar la filtración, pérdida o daño de la información que recopilamos. La información recibida a través de consultas se trata solo en la medida necesaria para responder, y se gestiona o elimina adecuadamente una vez cumplida su finalidad."
+   ],
+   [
+    "Solicitudes de acceso, rectificación o supresión",
+    "Si solicita el acceso, la rectificación, la suspensión del uso o la supresión de los datos personales que conservamos sobre usted, responderemos con prontitud conforme a la ley tras verificar su identidad. Envíe sus solicitudes al contacto que figura más abajo."
+   ],
+   [
+    "Exención de responsabilidad",
+    "No somos responsables de la información ni de los servicios ofrecidos en sitios externos a los que se acceda mediante enlaces o banners del Sitio.\nNos esforzamos por mantener exacta la información de los artículos e ilustraciones del Sitio, pero no garantizamos su exactitud ni su seguridad. No nos hacemos responsables de ningún daño derivado del uso del Sitio. Consulte la página de Licencia para conocer las condiciones de uso de las ilustraciones."
+   ],
+   [
+    "Derechos de autor",
+    "Los derechos de autor de las ilustraciones y los textos del Sitio nos pertenecen. Las ilustraciones pueden utilizarse de forma gratuita dentro del ámbito de la Licencia, pero le rogamos que no redistribuya ni venda las ilustraciones en sí, ni reproduzca nuestros artículos sin autorización."
+   ],
+   [
+    "Cambios en esta política",
+    "Podemos modificar esta política sin previo aviso para reflejar cambios en la legislación o en el Sitio. La política revisada entrará en vigor en el momento de su publicación en esta página.\nFecha de establecimiento: 17 de octubre de 2026\nÚltima actualización: 20 de diciembre de 2026"
    ],
    [
     "Contacto",
-    "Si tienes alguna pregunta, escríbenos a la dirección de abajo."
+    "StudyShort Inc. (operador de FuwaFuwa)\nCorreo electrónico: support@studyshort.co.jp\nConsulte también la página de Contacto."
    ]
   ],
   "ad_label": "Publicidad",
@@ -750,16 +794,60 @@
   "privacy_title": "Política de privacidade",
   "privacy_body": [
    [
+    "Nossa abordagem",
+    "A StudyShort Inc. (\"nós\") opera o FuwaFuwa (https://rakuearn.com, \"o Site\"), um site de ilustrações gratuitas. Esta Política de Privacidade explica como tratamos as informações dos visitantes. O Site pode ser usado sem a criação de uma conta."
+   ],
+   [
+    "Informações que coletamos",
+    "Podemos coletar as seguintes informações:\n・Informações que você nos envia ao entrar em contato (como seu nome, endereço de e-mail e mensagem)\n・Informações enviadas automaticamente quando você visita o Site (como endereço IP, tipo de navegador, informações do dispositivo, página de referência, páginas visualizadas e horário de acesso)\n・Informações coletadas por provedores de publicidade por meio de cookies e tecnologias semelhantes (consulte \"Publicidade\" e \"Informações enviadas a terceiros\" abaixo)"
+   ],
+   [
+    "Como usamos as informações",
+    "Usamos as informações que coletamos para:\n・Responder a solicitações e entrar em contato com você quando necessário\n・Exibir e operar o Site de forma confiável, e responder a acessos não autorizados e problemas de segurança\n・Melhorar o Site e planejar novas ilustrações e artigos\n・Exibir anúncios e medir sua eficácia"
+   ],
+   [
     "Publicidade",
-    "Este site usa serviços de publicidade de terceiros, como o Google AdSense. Esses provedores podem usar cookies para exibir anúncios com base nas suas visitas a este e a outros sites. Você pode desativar os anúncios personalizados nas Configurações de anúncios do Google."
+    "O Site usa o Google AdSense, um serviço de publicidade de terceiros.\nFornecedores terceiros, incluindo o Google, usam cookies para exibir anúncios com base em suas visitas anteriores ao Site ou a outros sites. O uso de cookies de publicidade pelo Google permite que ele e seus parceiros exibam anúncios para você com base em suas visitas ao Site e/ou a outros sites na Internet.\nVocê pode desativar a publicidade personalizada acessando as Configurações de anúncios do Google (https://adssettings.google.com/). Você também pode desativar o uso de cookies por um fornecedor terceiro para publicidade personalizada acessando www.aboutads.info.\nPara saber mais sobre como o Google usa as informações, consulte \"Como o Google usa as informações de sites ou apps que utilizam nossos serviços\" (https://policies.google.com/technologies/ads).\nOs anúncios no Site são identificados (por exemplo, \"Patrocinado\") para diferenciá-los de nossas ilustrações e conteúdos. Atualmente, o Site não veicula publicidade de afiliados."
    ],
    [
     "Análise de acesso",
-    "Podemos usar ferramentas de análise que coletam dados de tráfego por meio de cookies. Esses dados são anônimos e não identificam você pessoalmente."
+    "Atualmente, o Site não usa ferramentas de análise que armazenam cookies no seu navegador, como o Google Analytics.\nUsamos o Google Search Console para entender com que frequência o Site aparece e é clicado nos resultados de pesquisa; essa ferramenta não armazena cookies nos navegadores dos visitantes.\nO Site é entregue por meio da Cloudflare (Cloudflare, Inc.), que processa registros de acesso (como endereço IP, horário e páginas visualizadas) para uma entrega confiável e segura.\nCaso venhamos a adotar uma ferramenta de análise no futuro, atualizaremos esta política."
+   ],
+   [
+    "Informações enviadas a terceiros",
+    "O Site usa os seguintes serviços, e seu navegador envia informações a cada provedor. As informações são tratadas de acordo com a política de privacidade de cada provedor.\n\n■ Google AdSense (Google LLC)\nInformações enviadas: identificadores como cookies, endereço IP, informações do dispositivo e do navegador, URL da página visualizada, página de referência, horário de acesso\nFinalidade: exibir anúncios, medir o desempenho dos anúncios, prevenir fraudes\nPolítica de privacidade: https://policies.google.com/privacy\nDesativação (Configurações de anúncios): https://adssettings.google.com/\n\n■ Google Fonts (Google LLC)\nInformações enviadas: endereço IP, informações do navegador, página de referência\nFinalidade: exibir fontes da web no Site\nPolítica de privacidade: https://policies.google.com/privacy\n\n■ Cloudflare (Cloudflare, Inc.)\nInformações enviadas: endereço IP, informações do navegador, URL da página visualizada, horário de acesso\nFinalidade: entregar o Site, melhorar a velocidade, proteger contra acessos não autorizados\nPolítica de privacidade: https://www.cloudflare.com/privacypolicy/"
+   ],
+   [
+    "Cookies",
+    "Cookies são pequenos dados armazenados no seu navegador quando você visita um site. Eles não contêm informações que identifiquem você diretamente, como seu nome, endereço, endereço de e-mail ou número de telefone.\nVocê pode desativar ou excluir os cookies nas configurações do seu navegador. Se você desativar os cookies, alguns recursos ou anúncios poderão não ser exibidos corretamente."
+   ],
+   [
+    "Compartilhamento com terceiros",
+    "Não fornecemos suas informações pessoais a terceiros sem o seu consentimento, exceto:\n・Quando exigido por lei\n・Quando for necessário para proteger a vida, a integridade física ou o patrimônio de uma pessoa e for difícil obter o consentimento\n・Em outros casos permitidos pela legislação aplicável de proteção de dados pessoais"
+   ],
+   [
+    "Segurança",
+    "Adotamos as medidas necessárias e adequadas para evitar o vazamento, a perda ou o dano das informações que coletamos. As informações recebidas por meio de solicitações são tratadas apenas na medida necessária para respondê-las e são gerenciadas ou excluídas adequadamente após o cumprimento de sua finalidade."
+   ],
+   [
+    "Solicitações de acesso, correção ou exclusão",
+    "Caso você solicite o acesso, a correção, a suspensão do uso ou a exclusão de informações pessoais que mantemos sobre você, responderemos prontamente, de acordo com a lei, após confirmar sua identidade. Envie suas solicitações para o contato abaixo."
+   ],
+   [
+    "Isenção de responsabilidade",
+    "Não nos responsabilizamos por informações ou serviços oferecidos em sites externos acessados por meio de links ou banners do Site.\nEmpenhamo-nos para manter precisas as informações dos artigos e das ilustrações do Site, mas não garantimos sua precisão ou segurança. Não nos responsabilizamos por quaisquer danos decorrentes do uso do Site. Consulte a página Licença para conhecer os termos de uso das ilustrações."
+   ],
+   [
+    "Direitos autorais",
+    "Os direitos autorais das ilustrações e dos textos do Site pertencem a nós. As ilustrações podem ser usadas gratuitamente dentro do escopo da Licença, mas pedimos que você não redistribua nem venda as próprias ilustrações, nem reproduza nossos artigos sem permissão."
+   ],
+   [
+    "Alterações nesta política",
+    "Podemos alterar esta política sem aviso prévio para refletir mudanças na legislação ou no Site. A política revisada entra em vigor a partir de sua publicação nesta página.\nData de estabelecimento: 17 de outubro de 2026\nÚltima atualização: 20 de dezembro de 2026"
    ],
    [
     "Contato",
-    "Em caso de dúvidas, envie um e-mail para o endereço abaixo."
+    "StudyShort Inc. (operadora do FuwaFuwa)\nE-mail: support@studyshort.co.jp\nConsulte também a página Contato."
    ]
   ],
   "ad_label": "Publicidade",
@@ -948,16 +1036,60 @@
   "privacy_title": "Politique de confidentialité",
   "privacy_body": [
    [
+    "Notre démarche",
+    "StudyShort Inc. (« nous ») exploite FuwaFuwa (https://rakuearn.com, « le Site »), un site d'illustrations gratuites. La présente Politique de confidentialité explique comment nous traitons les informations concernant les visiteurs. Le Site peut être utilisé sans créer de compte."
+   ],
+   [
+    "Informations que nous collectons",
+    "Nous pouvons collecter les informations suivantes :\n・Les informations que vous nous transmettez lorsque vous nous contactez (telles que votre nom, votre adresse e-mail et votre message)\n・Les informations transmises automatiquement lorsque vous visitez le Site (telles que l'adresse IP, le type de navigateur, les informations sur l'appareil, la page de provenance, les pages consultées et l'heure d'accès)\n・Les informations collectées par les fournisseurs publicitaires au moyen de cookies et de technologies similaires (voir « Publicité » et « Informations transmises à des tiers » ci-dessous)"
+   ],
+   [
+    "Utilisation des informations",
+    "Nous utilisons les informations collectées pour :\n・Répondre aux demandes et vous contacter si nécessaire\n・Afficher et exploiter le Site de manière fiable, et faire face aux accès non autorisés et aux problèmes de sécurité\n・Améliorer le Site et concevoir de nouvelles illustrations et de nouveaux articles\n・Diffuser des publicités et mesurer leur efficacité"
+   ],
+   [
     "Publicité",
-    "Ce site utilise des services publicitaires tiers comme Google AdSense. Ces fournisseurs peuvent utiliser des cookies pour afficher des annonces en fonction de vos visites sur ce site et d'autres sites. Vous pouvez désactiver les annonces personnalisées dans les paramètres des annonces Google."
+    "Le Site utilise Google AdSense, un service publicitaire tiers.\nDes fournisseurs tiers, y compris Google, utilisent des cookies pour diffuser des annonces en fonction de vos visites antérieures sur le Site ou sur d'autres sites web. Grâce aux cookies publicitaires, Google et ses partenaires adaptent les annonces diffusées auprès de vous en fonction de vos visites sur le Site et/ou sur d'autres sites Internet.\nVous pouvez désactiver la publicité personnalisée en vous rendant dans les Paramètres des annonces Google (https://adssettings.google.com/). Vous pouvez également désactiver l'utilisation de cookies par un fournisseur tiers à des fins de publicité personnalisée en vous rendant sur www.aboutads.info.\nPour en savoir plus sur la manière dont Google utilise les informations, consultez « Comment Google utilise les informations des sites ou applications qui utilisent ses services » (https://policies.google.com/technologies/ads).\nLes annonces du Site sont signalées (par exemple, « Sponsorisé ») afin de les distinguer de nos illustrations et de nos contenus. Le Site ne diffuse actuellement aucune publicité d'affiliation."
    ],
    [
     "Mesure d'audience",
-    "Nous pouvons utiliser des outils de mesure d'audience qui collectent des données de trafic à l'aide de cookies. Ces données sont anonymes et ne permettent pas de vous identifier."
+    "Le Site n'utilise actuellement aucun outil d'analyse qui enregistre des cookies dans votre navigateur, tel que Google Analytics.\nNous utilisons Google Search Console pour savoir à quelle fréquence le Site apparaît et est cliqué dans les résultats de recherche ; cet outil n'enregistre pas de cookies dans le navigateur des visiteurs.\nLe Site est diffusé via Cloudflare (Cloudflare, Inc.), qui traite des journaux d'accès (tels que l'adresse IP, l'heure et les pages consultées) afin d'assurer une diffusion fiable et sécurisée.\nSi nous mettons en place un outil d'analyse à l'avenir, nous mettrons à jour la présente politique."
+   ],
+   [
+    "Informations transmises à des tiers",
+    "Le Site utilise les services suivants, et votre navigateur transmet des informations à chaque fournisseur. Ces informations sont traitées conformément à la politique de confidentialité de chaque fournisseur.\n\n■ Google AdSense (Google LLC)\nInformations transmises : identifiants tels que les cookies, adresse IP, informations sur l'appareil et le navigateur, URL de la page consultée, page de provenance, heure d'accès\nFinalité : diffusion d'annonces, mesure des performances publicitaires, prévention de la fraude\nPolitique de confidentialité : https://policies.google.com/privacy\nDésactivation (Paramètres des annonces) : https://adssettings.google.com/\n\n■ Google Fonts (Google LLC)\nInformations transmises : adresse IP, informations sur le navigateur, page de provenance\nFinalité : affichage des polices web sur le Site\nPolitique de confidentialité : https://policies.google.com/privacy\n\n■ Cloudflare (Cloudflare, Inc.)\nInformations transmises : adresse IP, informations sur le navigateur, URL de la page consultée, heure d'accès\nFinalité : diffusion du Site, amélioration de la vitesse, protection contre les accès non autorisés\nPolitique de confidentialité : https://www.cloudflare.com/privacypolicy/"
+   ],
+   [
+    "Cookies",
+    "Les cookies sont de petits fichiers de données enregistrés dans votre navigateur lorsque vous visitez un site web. Ils ne contiennent pas d'informations permettant de vous identifier directement, telles que votre nom, votre adresse postale, votre adresse e-mail ou votre numéro de téléphone.\nVous pouvez désactiver ou supprimer les cookies dans les paramètres de votre navigateur. Si vous désactivez les cookies, certaines fonctionnalités ou annonces risquent de ne pas s'afficher correctement."
+   ],
+   [
+    "Communication à des tiers",
+    "Nous ne communiquons pas vos informations personnelles à des tiers sans votre consentement, sauf dans les cas suivants :\n・Lorsque la loi l'exige\n・Lorsque cela est nécessaire pour protéger la vie, l'intégrité physique ou les biens d'une personne et qu'il est difficile d'obtenir son consentement\n・Dans les autres cas autorisés par la législation applicable en matière de protection des données personnelles"
+   ],
+   [
+    "Sécurité",
+    "Nous prenons les mesures nécessaires et appropriées pour prévenir la fuite, la perte ou l'altération des informations que nous collectons. Les informations reçues dans le cadre des demandes ne sont traitées que dans la mesure nécessaire pour y répondre, et sont gérées ou supprimées de manière appropriée une fois leur finalité atteinte."
+   ],
+   [
+    "Demandes d'accès, de rectification ou de suppression",
+    "Si vous demandez l'accès, la rectification, la suspension de l'utilisation ou la suppression des informations personnelles que nous détenons à votre sujet, nous y répondrons dans les meilleurs délais, conformément à la loi, après vérification de votre identité. Veuillez adresser vos demandes au contact indiqué ci-dessous."
+   ],
+   [
+    "Clause de non-responsabilité",
+    "Nous ne sommes pas responsables des informations ou services proposés sur des sites externes accessibles via des liens ou des bannières du Site.\nNous nous efforçons de maintenir exactes les informations des articles et des illustrations du Site, mais nous n'en garantissons ni l'exactitude ni la sécurité. Nous déclinons toute responsabilité pour tout dommage résultant de l'utilisation du Site. Veuillez consulter la page Licence pour connaître les conditions d'utilisation des illustrations."
+   ],
+   [
+    "Droits d'auteur",
+    "Les droits d'auteur sur les illustrations et les textes du Site nous appartiennent. Les illustrations peuvent être utilisées gratuitement dans le cadre de la Licence, mais nous vous prions de ne pas redistribuer ni vendre les illustrations elles-mêmes, ni reproduire nos articles sans autorisation."
+   ],
+   [
+    "Modifications de la présente politique",
+    "Nous pouvons modifier la présente politique sans préavis afin de tenir compte de l'évolution de la législation ou du Site. La politique révisée prend effet dès sa publication sur cette page.\nDate d'établissement : 17 octobre 2026\nDernière mise à jour : 20 décembre 2026"
    ],
    [
     "Contact",
-    "Pour toute question, écrivez-nous à l'adresse ci-dessous."
+    "StudyShort Inc. (exploitant de FuwaFuwa)\nE-mail : support@studyshort.co.jp\nVous pouvez également consulter la page Contact."
    ]
   ],
   "ad_label": "Publicité",
@@ -1146,16 +1278,60 @@
   "privacy_title": "Datenschutzerklärung",
   "privacy_body": [
    [
+    "Unser Ansatz",
+    "Die StudyShort Inc. („wir“) betreibt FuwaFuwa (https://rakuearn.com, „die Website“), eine Website mit kostenlosen Illustrationen. Diese Datenschutzerklärung erläutert, wie wir mit Informationen über Besucher umgehen. Die Website kann ohne Erstellung eines Kontos genutzt werden."
+   ],
+   [
+    "Erhobene Informationen",
+    "Wir können die folgenden Informationen erheben:\n・Informationen, die Sie uns bei einer Kontaktaufnahme übermitteln (z. B. Ihr Name, Ihre E-Mail-Adresse und Ihre Nachricht)\n・Informationen, die beim Besuch der Website automatisch übermittelt werden (z. B. IP-Adresse, Browsertyp, Geräteinformationen, verweisende Seite, aufgerufene Seiten und Zugriffszeit)\n・Informationen, die von Werbeanbietern mithilfe von Cookies und ähnlichen Technologien erhoben werden (siehe „Werbung“ und „An Dritte übermittelte Informationen“ unten)"
+   ],
+   [
+    "Verwendung der Informationen",
+    "Wir verwenden die erhobenen Informationen, um:\n・Anfragen zu beantworten und Sie bei Bedarf zu kontaktieren\n・die Website zuverlässig anzuzeigen und zu betreiben sowie auf unbefugte Zugriffe und Sicherheitsprobleme zu reagieren\n・die Website zu verbessern und neue Illustrationen und Artikel zu planen\n・Werbung auszuliefern und deren Wirksamkeit zu messen"
+   ],
+   [
     "Werbung",
-    "Diese Website nutzt Werbedienste von Drittanbietern wie Google AdSense. Diese Anbieter können Cookies verwenden, um Anzeigen auf Grundlage deiner Besuche auf dieser und anderen Websites anzuzeigen. Personalisierte Werbung kannst du in den Google-Anzeigeneinstellungen deaktivieren."
+    "Die Website verwendet Google AdSense, einen Werbedienst eines Drittanbieters.\nDrittanbieter, einschließlich Google, verwenden Cookies, um Anzeigen auf Grundlage Ihrer früheren Besuche auf der Website oder anderen Websites auszuliefern. Durch die Verwendung von Werbe-Cookies können Google und seine Partner Ihnen Anzeigen auf Grundlage Ihrer Besuche auf der Website und/oder anderen Websites im Internet präsentieren.\nSie können personalisierte Werbung deaktivieren, indem Sie die Google-Anzeigeneinstellungen (https://adssettings.google.com/) aufrufen. Sie können außerdem die Verwendung von Cookies durch Drittanbieter für personalisierte Werbung deaktivieren, indem Sie www.aboutads.info aufrufen.\nEinzelheiten dazu, wie Google Informationen verwendet, finden Sie unter „Wie Google Informationen von Websites oder Apps verwendet, die unsere Dienste nutzen“ (https://policies.google.com/technologies/ads).\nAnzeigen auf der Website sind gekennzeichnet (zum Beispiel mit „Anzeige“), um sie von unseren Illustrationen und Inhalten zu unterscheiden. Die Website enthält derzeit keine Affiliate-Werbung."
    ],
    [
     "Analyse",
-    "Wir können Analysetools einsetzen, die mithilfe von Cookies Zugriffsdaten erfassen. Diese Daten werden anonym erhoben und lassen keine Rückschlüsse auf deine Person zu."
+    "Die Website verwendet derzeit keine Analysetools, die Cookies in Ihrem Browser speichern, wie z. B. Google Analytics.\nWir verwenden die Google Search Console, um zu verstehen, wie häufig die Website in den Suchergebnissen erscheint und angeklickt wird; dabei werden keine Cookies in den Browsern der Besucher gespeichert.\nDie Website wird über Cloudflare (Cloudflare, Inc.) ausgeliefert, das Zugriffsdaten (z. B. IP-Adresse, Zeitpunkt und aufgerufene Seiten) für eine zuverlässige und sichere Auslieferung verarbeitet.\nSollten wir künftig ein Analysetool einführen, werden wir diese Erklärung aktualisieren."
+   ],
+   [
+    "An Dritte übermittelte Informationen",
+    "Die Website nutzt die folgenden Dienste, und Ihr Browser übermittelt Informationen an den jeweiligen Anbieter. Die Informationen werden gemäß der Datenschutzerklärung des jeweiligen Anbieters behandelt.\n\n■ Google AdSense (Google LLC)\nÜbermittelte Informationen: Kennungen wie Cookies, IP-Adresse, Geräte- und Browserinformationen, URL der aufgerufenen Seite, Referrer, Zugriffszeit\nZweck: Auslieferung von Anzeigen, Messung der Anzeigenleistung, Betrugsprävention\nDatenschutzerklärung: https://policies.google.com/privacy\nWiderspruch (Anzeigeneinstellungen): https://adssettings.google.com/\n\n■ Google Fonts (Google LLC)\nÜbermittelte Informationen: IP-Adresse, Browserinformationen, verweisende Seite\nZweck: Anzeige von Webschriften auf der Website\nDatenschutzerklärung: https://policies.google.com/privacy\n\n■ Cloudflare (Cloudflare, Inc.)\nÜbermittelte Informationen: IP-Adresse, Browserinformationen, URL der aufgerufenen Seite, Zugriffszeit\nZweck: Auslieferung der Website, Verbesserung der Geschwindigkeit, Schutz vor unbefugten Zugriffen\nDatenschutzerklärung: https://www.cloudflare.com/privacypolicy/"
+   ],
+   [
+    "Cookies",
+    "Cookies sind kleine Datenmengen, die beim Besuch einer Website in Ihrem Browser gespeichert werden. Sie enthalten keine Informationen, die Sie direkt identifizieren, wie Ihren Namen, Ihre Anschrift, Ihre E-Mail-Adresse oder Ihre Telefonnummer.\nSie können Cookies in den Einstellungen Ihres Browsers deaktivieren oder löschen. Wenn Sie Cookies deaktivieren, werden einige Funktionen oder Anzeigen möglicherweise nicht korrekt dargestellt."
+   ],
+   [
+    "Weitergabe an Dritte",
+    "Wir geben Ihre personenbezogenen Daten ohne Ihre Einwilligung nicht an Dritte weiter, außer:\n・wenn dies gesetzlich vorgeschrieben ist\n・wenn dies zum Schutz von Leben, Gesundheit oder Eigentum einer Person erforderlich ist und die Einholung einer Einwilligung schwierig ist\n・in sonstigen Fällen, die nach den geltenden Datenschutzgesetzen zulässig sind"
+   ],
+   [
+    "Sicherheit",
+    "Wir treffen die erforderlichen und angemessenen Maßnahmen, um die Offenlegung, den Verlust oder die Beschädigung der von uns erhobenen Informationen zu verhindern. Im Rahmen von Anfragen erhaltene Informationen werden nur in dem zur Beantwortung erforderlichen Umfang verarbeitet und nach Erfüllung ihres Zwecks ordnungsgemäß verwaltet oder gelöscht."
+   ],
+   [
+    "Anträge auf Auskunft, Berichtigung oder Löschung",
+    "Wenn Sie Auskunft über die von uns zu Ihrer Person gespeicherten personenbezogenen Daten oder deren Berichtigung, die Einstellung ihrer Nutzung oder ihre Löschung verlangen, werden wir nach Überprüfung Ihrer Identität unverzüglich und im Einklang mit den gesetzlichen Bestimmungen reagieren. Bitte richten Sie Ihre Anfragen an die unten angegebene Kontaktadresse."
+   ],
+   [
+    "Haftungsausschluss",
+    "Wir sind nicht verantwortlich für Informationen oder Dienste auf externen Websites, die über Links oder Banner auf der Website erreicht werden.\nWir bemühen uns, die Artikel und Informationen zu den Illustrationen auf der Website korrekt zu halten, übernehmen jedoch keine Gewähr für deren Richtigkeit oder Sicherheit. Wir haften nicht für Schäden, die aus der Nutzung der Website entstehen. Die Nutzungsbedingungen für die Illustrationen finden Sie auf der Seite „Lizenz“."
+   ],
+   [
+    "Urheberrecht",
+    "Das Urheberrecht an den Illustrationen und Texten auf der Website liegt bei uns. Die Illustrationen dürfen im Rahmen der Lizenz kostenlos verwendet werden; bitte verbreiten oder verkaufen Sie jedoch nicht die Illustrationen selbst und vervielfältigen Sie unsere Artikel nicht ohne Genehmigung."
+   ],
+   [
+    "Änderungen dieser Erklärung",
+    "Wir können diese Erklärung ohne vorherige Ankündigung ändern, um Änderungen der Rechtslage oder der Website Rechnung zu tragen. Die überarbeitete Erklärung tritt mit ihrer Veröffentlichung auf dieser Seite in Kraft.\nErstellt am: 17. Oktober 2026\nZuletzt aktualisiert am: 20. Dezember 2026"
    ],
    [
     "Kontakt",
-    "Bei Fragen schreib uns bitte an die unten stehende Adresse."
+    "StudyShort Inc. (Betreiber von FuwaFuwa)\nE-Mail: support@studyshort.co.jp\nSiehe auch die Seite „Kontakt“."
    ]
   ],
   "ad_label": "Anzeige",
@@ -1344,16 +1520,60 @@
   "privacy_title": "隐私政策",
   "privacy_body": [
    [
+    "我们的方针",
+    "StudyShort Inc.（以下简称“我们”）运营免费插画网站 FuwaFuwa（https://rakuearn.com，以下简称“本网站”）。本隐私政策说明我们如何处理与访问者相关的信息。无需注册账户即可使用本网站。"
+   ],
+   [
+    "我们收集的信息",
+    "我们可能会收集以下信息：\n・您联系我们时提供的信息（如姓名、电子邮件地址及咨询内容）\n・您访问本网站时自动发送的信息（如 IP 地址、浏览器类型、设备信息、来源页面、浏览的页面及访问时间）\n・广告服务商通过 Cookie 及类似技术收集的信息（请参阅下文“关于广告”及“向第三方发送的信息”）"
+   ],
+   [
+    "信息的使用目的",
+    "我们将收集的信息用于以下目的：\n・回复咨询，并在必要时与您联系\n・稳定地显示和运营本网站，并应对非法访问及安全问题\n・改进本网站，策划新的插画和文章\n・投放广告并衡量其效果"
+   ],
+   [
     "关于广告",
-    "本站使用 Google AdSense 等第三方广告服务。广告服务商可能会使用 Cookie，根据您访问本站及其他网站的记录展示广告。您可以在 Google 广告设置中关闭个性化广告。"
+    "本网站使用第三方广告服务 Google AdSense。\n包括 Google 在内的第三方供应商会使用 Cookie，根据您以往对本网站或其他网站的访问情况投放广告。Google 通过使用广告 Cookie，可让其及其合作伙伴根据您对本网站和/或互联网上其他网站的访问情况向您投放广告。\n您可以访问 Google 广告设置（https://adssettings.google.com/）停用个性化广告。您也可以访问 www.aboutads.info，停用第三方供应商为个性化广告而使用的 Cookie。\n有关 Google 如何使用信息的详情，请参阅“Google 如何使用来自使用其服务的网站或应用的信息”（https://policies.google.com/technologies/ads）。\n本网站的广告会附有标签（例如“赞助”），以便与我们的插画及内容相区分。本网站目前未投放联盟营销广告。"
    ],
    [
     "关于访问分析",
-    "本站可能使用通过 Cookie 收集流量数据的访问分析工具。这些数据以匿名方式收集，不会识别您的个人身份。"
+    "本网站目前未使用 Google Analytics 等会在您的浏览器中保存 Cookie 的访问分析工具。\n我们使用 Google Search Console 来了解本网站在搜索结果中的展示及点击情况；该工具不会在访问者的浏览器中保存 Cookie。\n本网站通过 Cloudflare（Cloudflare, Inc.）进行分发，Cloudflare 会为实现稳定、安全的分发而处理访问记录（如 IP 地址、时间及浏览的页面）。\n今后如引入访问分析工具，我们将更新本政策。"
    ],
    [
-    "联系我们",
-    "如有任何问题，请发送邮件至下方地址。"
+    "向第三方发送的信息",
+    "本网站使用以下服务，您的浏览器会向各服务商发送信息。相关信息将依照各服务商的隐私政策进行处理。\n\n■ Google AdSense（Google LLC）\n发送的信息：Cookie 等标识符、IP 地址、设备及浏览器信息、所浏览页面的 URL、来源页面、访问时间\n目的：投放广告、衡量广告效果、防止欺诈\n隐私政策：https://policies.google.com/privacy\n停用（广告设置）：https://adssettings.google.com/\n\n■ Google Fonts（Google LLC）\n发送的信息：IP 地址、浏览器信息、来源页面\n目的：在本网站上显示网页字体\n隐私政策：https://policies.google.com/privacy\n\n■ Cloudflare（Cloudflare, Inc.）\n发送的信息：IP 地址、浏览器信息、所浏览页面的 URL、访问时间\n目的：分发本网站、提升速度、防范非法访问\n隐私政策：https://www.cloudflare.com/privacypolicy/"
+   ],
+   [
+    "关于 Cookie",
+    "Cookie 是您访问网站时保存在浏览器中的少量数据，不包含姓名、住址、电子邮件地址或电话号码等可直接识别您身份的信息。\n您可以在浏览器设置中停用或删除 Cookie。停用 Cookie 后，部分功能或广告可能无法正常显示。"
+   ],
+   [
+    "向第三方提供信息",
+    "除以下情形外，未经您同意，我们不会向第三方提供您的个人信息：\n・法律法规要求时\n・为保护他人的生命、身体或财产所必需，且难以取得本人同意时\n・适用的个人信息保护法律法规允许的其他情形"
+   ],
+   [
+    "安全管理",
+    "我们会采取必要且适当的措施，防止所收集信息的泄露、丢失或损毁。通过咨询获得的信息仅在答复所需范围内处理，并在目的达成后予以妥善管理或删除。"
+   ],
+   [
+    "查阅、更正、删除请求",
+    "如您要求查阅、更正、停止使用或删除我们所持有的您的个人信息，我们将在确认您的身份后，依照法律法规及时予以答复。请通过下方联系方式提出请求。"
+   ],
+   [
+    "免责声明",
+    "对于通过本网站的链接或横幅访问的外部网站所提供的信息或服务，我们不承担责任。\n我们致力于确保本网站文章及插画信息的准确性，但不保证其准确性或安全性。对于因使用本网站而产生的任何损失，我们概不负责。插画的使用条件请参阅“使用条款”页面。"
+   ],
+   [
+    "关于著作权",
+    "本网站插画及文字的著作权归我们所有。插画可在使用条款规定的范围内免费使用，但请勿再次分发或出售插画本身，也请勿擅自转载我们的文章。"
+   ],
+   [
+    "本政策的变更",
+    "为反映法律法规或本网站的变化，我们可能会在不另行通知的情况下变更本政策。变更后的政策自在本页面公布之时起生效。\n制定日期：2026年10月17日\n最后更新：2026年12月20日"
+   ],
+   [
+    "联系方式",
+    "StudyShort Inc.（FuwaFuwa 运营方）\n电子邮件：support@studyshort.co.jp\n另请参阅“联系我们”页面。"
    ]
   ],
   "ad_label": "广告",
@@ -1542,16 +1762,60 @@
   "privacy_title": "개인정보처리방침",
   "privacy_body": [
    [
+    "기본 방침",
+    "StudyShort Inc.(이하 \"당사\")는 무료 일러스트 사이트 FuwaFuwa(https://rakuearn.com, 이하 \"본 사이트\")를 운영하고 있습니다. 본 개인정보 처리방침은 당사가 방문자에 관한 정보를 어떻게 취급하는지 설명합니다. 본 사이트는 계정을 만들지 않고도 이용할 수 있습니다."
+   ],
+   [
+    "수집하는 정보",
+    "당사는 다음과 같은 정보를 수집할 수 있습니다.\n・문의 시 이용자가 보내는 정보(이름, 이메일 주소, 문의 내용 등)\n・본 사이트 방문 시 자동으로 전송되는 정보(IP 주소, 브라우저 종류, 기기 정보, 참조 페이지, 열람한 페이지, 접속 시간 등)\n・광고 사업자가 쿠키 및 유사 기술을 통해 수집하는 정보(아래 \"광고에 대하여\" 및 \"제3자에게 전송되는 정보\" 참조)"
+   ],
+   [
+    "정보의 이용 목적",
+    "당사는 수집한 정보를 다음 목적으로 이용합니다.\n・문의에 대한 답변 및 필요한 경우의 연락\n・본 사이트의 안정적인 표시 및 운영, 부정 접속 및 보안 문제 대응\n・본 사이트 개선 및 새로운 일러스트와 기사 기획\n・광고 게재 및 광고 효과 측정"
+   ],
+   [
     "광고에 대하여",
-    "본 사이트는 Google AdSense 등 제3자 광고 서비스를 이용합니다. 광고 사업자는 본 사이트 및 다른 사이트 방문 정보를 바탕으로 쿠키를 사용해 관심사에 맞는 광고를 표시할 수 있습니다. 맞춤 광고는 Google 광고 설정에서 끌 수 있습니다."
+    "본 사이트는 제3자 광고 서비스인 Google AdSense를 이용하고 있습니다.\nGoogle을 비롯한 제3자 공급업체는 쿠키를 사용하여 이용자가 본 사이트나 다른 웹사이트를 과거에 방문한 기록을 바탕으로 광고를 게재합니다. Google은 광고 쿠키를 사용함으로써 Google 및 파트너가 본 사이트 및/또는 인터넷상의 다른 사이트 방문 기록을 바탕으로 이용자에게 광고를 게재할 수 있습니다.\n이용자는 Google 광고 설정(https://adssettings.google.com/)에서 맞춤 광고를 사용 중지할 수 있습니다. 또한 www.aboutads.info에 방문하여 제3자 공급업체가 맞춤 광고를 위해 쿠키를 사용하는 것을 사용 중지할 수도 있습니다.\nGoogle의 정보 이용 방식에 관한 자세한 내용은 \"Google 서비스를 사용하는 사이트 또는 앱의 정보를 Google이 사용하는 방법\"(https://policies.google.com/technologies/ads)을 참조하시기 바랍니다.\n본 사이트의 광고에는 당사의 일러스트 및 콘텐츠와 구별할 수 있도록 표시(예: \"스폰서\")가 붙어 있습니다. 본 사이트는 현재 제휴(어필리에이트) 광고를 게재하지 않습니다."
    ],
    [
     "접속 분석에 대하여",
-    "본 사이트는 쿠키를 이용해 트래픽 데이터를 수집하는 접속 분석 도구를 사용할 수 있습니다. 이 데이터는 익명으로 수집되며 개인을 식별하지 않습니다."
+    "본 사이트는 현재 Google Analytics 등 이용자의 브라우저에 쿠키를 저장하는 접속 분석 도구를 사용하지 않습니다.\n당사는 검색 결과에서 본 사이트가 노출되고 클릭되는 빈도를 파악하기 위해 Google Search Console을 이용하고 있으며, 이 도구는 방문자의 브라우저에 쿠키를 저장하지 않습니다.\n본 사이트는 Cloudflare(Cloudflare, Inc.)를 통해 제공되며, Cloudflare는 안정적이고 안전한 제공을 위해 접속 기록(IP 주소, 시간, 열람한 페이지 등)을 처리합니다.\n향후 접속 분석 도구를 도입하는 경우 본 방침을 업데이트하겠습니다."
    ],
    [
-    "문의",
-    "궁금한 점이 있으면 아래 이메일 주소로 연락해 주세요."
+    "제3자에게 전송되는 정보",
+    "본 사이트는 다음 서비스를 이용하고 있으며, 이용자의 브라우저는 각 사업자에게 정보를 전송합니다. 해당 정보는 각 사업자의 개인정보 처리방침에 따라 취급됩니다.\n\n■ Google AdSense(Google LLC)\n전송되는 정보: 쿠키 등의 식별자, IP 주소, 기기 및 브라우저 정보, 열람한 페이지의 URL, 참조 페이지, 접속 시간\n목적: 광고 게재, 광고 성과 측정, 부정행위 방지\n개인정보 처리방침: https://policies.google.com/privacy\n사용 중지(광고 설정): https://adssettings.google.com/\n\n■ Google Fonts(Google LLC)\n전송되는 정보: IP 주소, 브라우저 정보, 참조 페이지\n목적: 본 사이트에서 웹 글꼴 표시\n개인정보 처리방침: https://policies.google.com/privacy\n\n■ Cloudflare(Cloudflare, Inc.)\n전송되는 정보: IP 주소, 브라우저 정보, 열람한 페이지의 URL, 접속 시간\n목적: 본 사이트 제공, 속도 향상, 부정 접속 방지\n개인정보 처리방침: https://www.cloudflare.com/privacypolicy/"
+   ],
+   [
+    "쿠키에 대하여",
+    "쿠키란 웹사이트를 방문할 때 브라우저에 저장되는 작은 데이터입니다. 쿠키에는 이름, 주소, 이메일 주소, 전화번호 등 이용자를 직접 식별할 수 있는 정보는 포함되지 않습니다.\n이용자는 브라우저 설정에서 쿠키를 사용 중지하거나 삭제할 수 있습니다. 쿠키를 사용 중지하면 일부 기능이나 광고가 올바르게 표시되지 않을 수 있습니다."
+   ],
+   [
+    "제3자 제공",
+    "당사는 다음의 경우를 제외하고 이용자의 동의 없이 개인정보를 제3자에게 제공하지 않습니다.\n・법령에 따라 요구되는 경우\n・사람의 생명, 신체 또는 재산을 보호하기 위해 필요하며 본인의 동의를 얻기 어려운 경우\n・그 밖에 관련 개인정보 보호 법령에서 허용하는 경우"
+   ],
+   [
+    "안전 관리",
+    "당사는 수집한 정보의 유출, 분실 또는 훼손을 방지하기 위해 필요하고 적절한 조치를 취합니다. 문의를 통해 받은 정보는 답변에 필요한 범위에서만 취급하며, 목적이 달성된 후에는 적절히 관리하거나 삭제합니다."
+   ],
+   [
+    "열람·정정·삭제 요청",
+    "당사가 보유한 이용자 본인의 개인정보에 대해 열람, 정정, 이용 정지 또는 삭제를 요청하시는 경우, 본인 확인 후 법령에 따라 신속하게 대응하겠습니다. 요청은 아래 연락처로 보내 주시기 바랍니다."
+   ],
+   [
+    "면책 사항",
+    "본 사이트의 링크나 배너를 통해 이동한 외부 사이트에서 제공되는 정보 또는 서비스에 대해서는 당사가 책임을 지지 않습니다.\n당사는 본 사이트의 기사 및 일러스트 정보를 정확하게 유지하기 위해 노력하고 있으나, 그 정확성이나 안전성을 보장하지는 않습니다. 본 사이트 이용으로 인해 발생한 어떠한 손해에 대해서도 당사는 책임을 지지 않습니다. 일러스트의 이용 조건은 \"이용약관\" 페이지를 참조하시기 바랍니다."
+   ],
+   [
+    "저작권",
+    "본 사이트에 게재된 일러스트 및 글의 저작권은 당사에 있습니다. 일러스트는 이용약관의 범위 내에서 무료로 이용할 수 있으나, 일러스트 자체를 재배포하거나 판매하는 행위, 당사의 기사를 무단으로 전재하는 행위는 삼가 주시기 바랍니다."
+   ],
+   [
+    "본 방침의 변경",
+    "당사는 법령 또는 본 사이트의 변경 사항을 반영하기 위해 사전 통지 없이 본 방침을 변경할 수 있습니다. 변경된 방침은 이 페이지에 게시된 시점부터 효력이 발생합니다.\n제정일: 2026년 10월 17일\n최종 업데이트: 2026년 12월 20일"
+   ],
+   [
+    "문의처",
+    "StudyShort Inc.(FuwaFuwa 운영자)\n이메일: support@studyshort.co.jp\n\"문의\" 페이지도 참조하시기 바랍니다."
    ]
   ],
   "ad_label": "광고",

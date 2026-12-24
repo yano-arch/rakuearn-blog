@@ -92,8 +92,16 @@ def tag_href(lang, tg):
     return url(lang, "tag", tg) if k in TAGS.get(lang, {}) else f"{url(lang)}?q={quote(tg)}"
 
 
+# 忍者AdMax（日本語ページだけ。1ページに1つ：一覧・記事は上部、イラストページはダウンロード横）
+ADMAX_TAG = '<script src="https://adm.shinobi.jp/s/721abbdb3d8b4c3dbb2708f9dffd3edc"></script>'
+ADMAX_LANGS = ["ja"]
+ADMAX_SLOTS = ("top", "side")
+
+
 def ad(slot, lang):
     label = f'<span class="ad-label">{e(UI[lang]["ad_label"])}</span>'
+    if ADMAX_TAG and lang in ADMAX_LANGS and slot in ADMAX_SLOTS:
+        return f'<div class="ad ad-{slot} ad-admax">{label}<!-- admax -->{ADMAX_TAG}<!-- admax --></div>'
     if ADSENSE_CLIENT and ADSENSE_SLOTS.get(slot):
         return (f'<div class="ad ad-{slot}">{label}<ins class="adsbygoogle" style="display:block" '
                 f'data-ad-client="{ADSENSE_CLIENT}" data-ad-slot="{ADSENSE_SLOTS.get(slot, "")}" '
